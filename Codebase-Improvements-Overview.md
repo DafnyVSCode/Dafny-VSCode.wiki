@@ -1,0 +1,42 @@
+This page collects possible improvements to the Dafny VSCode codebase and current shortcomings.
+
+## General
+
+- [ ] Status bar (also see [#15](https://github.com/DafnyVSCode/Dafny-VSCode/issues/15))
+- [ ] Smart verify queueing on file changes
+- [ ] Clean up unused files
+- [ ] Support for single files outside of workspaces (also see [#5](https://github.com/DafnyVSCode/Dafny-VSCode/issues/5))
+- [ ] Configuration hot reloading ([#43](https://github.com/DafnyVSCode/Dafny-VSCode/issues/43))
+- [ ] Handling of larger workspaces with references (also see [#18](https://github.com/DafnyVSCode/Dafny-VSCode/issues/18))
+- [ ] Compile arguments
+- [ ] Error handling
+
+## Client (VSCode Editor Window)
+
+- [ ] Dafny Runner is currently not safe for paths with some special characters
+
+## VSCode Language Server
+
+- [ ] Process management of dafny verifier
+- [ ] Clean Interface and Parsing of dafny verifier output (currently distributed in multiple files)
+- [ ] Symbol Server / Table
+- [ ] Much string/regex parsing to find positions in code (also used for refactorings)
+- [ ] Handle Dafny Version Management better [#29](https://github.com/DafnyVSCode/Dafny-VSCode/issues/29)
+
+## Tests
+
+- [ ] Unit (Currently none available)
+  - **TODO**: Lots of server side features. Currently not possible due to high coupling.
+- [ ] Integration (client ↔️ server)
+  - [x] ~Test simple verification call~
+  - [x] ~Test counter model call with errors~
+  - [x] ~Test counter model call without errors~
+- [ ] e2e tests (vscode integration)
+  - [x] ~Language Detection, and Backend Startup test.~
+  - [ ] Check that errors are reported / highlighted
+  - [ ] Check that counter model data is displayed
+  - [ ] Editing / Queueing
+  - [ ] References
+  - [ ] Compile
+  - [ ] Compile & Run
+  - [ ] Dafny install / uninstall / (server restart)
