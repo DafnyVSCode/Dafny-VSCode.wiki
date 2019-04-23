@@ -1,4 +1,8 @@
+## Overview
+
 * [Debugger](#debugger)
+* Better refactoring support (see thesis)
+* Contract Generation (see thesis)
 
 ## Debugger
 
