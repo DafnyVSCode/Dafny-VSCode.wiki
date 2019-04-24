@@ -31,11 +31,12 @@ Note: for new Features, please got to the [Feature Wishlist](https://github.com/
 ## Tests
 
 - [ ] Unit (Currently none available)
-  - **TODO**: Lots of server side features. Currently not possible due to high coupling.
+  - **TODO**: Lots of server side features. Currently difficult due to high coupling.
 - [ ] Integration (client ↔️ server)
   - [x] ~Test simple verification call~
   - [x] ~Test counter model call with errors~
   - [x] ~Test counter model call without errors~
+  - [ ] ...
 - [ ] e2e tests (vscode integration)
   - [x] ~Language Detection, and Backend Startup test.~
   - [ ] Check that errors are reported / highlighted
