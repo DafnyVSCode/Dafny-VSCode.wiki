@@ -1,12 +1,13 @@
 This page is a wish-list of new features.
 
-## Overview
-
 * [Debugger](#debugger)
-* Better refactoring support (see thesis)
-* Contract Generation (see thesis)
+* Better refactoring support (also see thesis)
+* Better contract generation (also see thesis)
+* [Display variable types as hover text](#variable-type-as-hover)
 
-## Debugger
+## Details
+
+### Debugger
 
 From the Thesis document:
 
@@ -30,3 +31,8 @@ From the Thesis document:
 > team. While this task is difficult, the result would be having an important feature that all
 > users of modern IDEs anticipate in a language integration. It therefore should be a primary
 > consideration when deciding on how to extend this project.
+
+### Variable Type as Hover
+
+* Must first be implemented in Dafny Language Server
+* On demand querying for better performance?
