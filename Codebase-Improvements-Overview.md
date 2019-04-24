@@ -18,8 +18,8 @@ This page collects possible improvements to the Dafny VSCode codebase and curren
 ## VSCode Language Server
 
 - [ ] ***Rewrite Symbol Server / Table***
-- [ ] ***Process management of dafny verifier***
-- [ ] ***Clean Interface and Parsing of dafny verifier output*** (currently distributed in multiple files)
+- [ ] ***Process management of dafny verifier*** (also see #25, #15)
+- [ ] ***Clean Interface and Parsing of dafny verifier output*** (currently distributed in multiple files; possibly also see #46)
 - [ ] ***Much string/regex parsing to find positions in code (also used for refactorings)***
 - [ ] Handle Dafny Version Management better [#29](https://github.com/DafnyVSCode/Dafny-VSCode/issues/29)
 
