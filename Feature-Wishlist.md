@@ -1,9 +1,13 @@
 This page is a wish-list of new features.
 
+## General
+
 * [Debugger](#debugger)
 * Better refactoring support (also see thesis)
 * Better contract generation (also see thesis)
 * [Display variable types as hover text](#variable-type-as-hover)
+
+----
 
 ## Details
 
