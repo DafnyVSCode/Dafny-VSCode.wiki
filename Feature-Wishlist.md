@@ -5,6 +5,7 @@ This page is a wish-list of new features.
 * [Debugger](#debugger)
 * Better refactoring support (also see thesis)
 * Better contract generation (also see thesis)
+* Compile arguments configurable
 * [Display variable types as hover text](#variable-type-as-hover)
 
 ----
