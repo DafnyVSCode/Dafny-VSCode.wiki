@@ -5,10 +5,10 @@ Note: for new Features, please got to the [Feature Wishlist](https://github.com/
 ## General
 
 - [ ] Smart verify queueing on file changes
-- [ ] Status bar (also see [#15](https://github.com/DafnyVSCode/Dafny-VSCode/issues/15))
 - [ ] Handling of larger workspaces and cross-file references (also see [#18](https://github.com/DafnyVSCode/Dafny-VSCode/issues/18))
 - [ ] Support for single files outside of workspaces (also see [#5](https://github.com/DafnyVSCode/Dafny-VSCode/issues/5))
 - [ ] Configuration hot reloading ([#43](https://github.com/DafnyVSCode/Dafny-VSCode/issues/43))
+- [ ] Status bar (also see [#15](https://github.com/DafnyVSCode/Dafny-VSCode/issues/15))
 - [ ] Compile arguments
 - [ ] Improve Error handling
 - [ ] Clean up unused files
