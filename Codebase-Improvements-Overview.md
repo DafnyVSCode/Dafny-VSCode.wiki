@@ -1,5 +1,7 @@
 This page collects possible improvements to the Dafny VSCode codebase and current shortcomings.
 
+Note: for new Features, please got to the [Feature Wishlist](https://github.com/DafnyVSCode/Dafny-VSCode/wiki/Feature-Wishlist).
+
 ## General
 
 - [ ] Smart verify queueing on file changes
