@@ -1,3 +1,5 @@
+This page is a wish-list of new features.
+
 ## Overview
 
 * [Debugger](#debugger)
