@@ -30,6 +30,8 @@ Note: for new Features, please got to the [Feature Wishlist](https://github.com/
 
 ## Tests
 
+(See [CI Tipps](https://code.visualstudio.com/api/working-with-extensions/continuous-integration) for Azure DevOps)
+
 - [ ] Unit (Currently none available)
   - **TODO**: Lots of server side features. Currently difficult due to high coupling.
 - [ ] Integration (client ↔️ server)
