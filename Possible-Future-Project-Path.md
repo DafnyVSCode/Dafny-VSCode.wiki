@@ -1,7 +1,7 @@
 This page is a scratchpad to list Ideas about the future of this Project.
 
 ## Option 1
-- Clean up / partially reimplement the existing Dafny VSCode Server part according to the list from [Codebase-Improvements](Codebase-Improvements)
+- Clean up / partially reimplement the existing Dafny VSCode Server part according to [Codebase-Improvements](Codebase-Improvements)
 - Add new Features to this cleaned up code base
 
 [Overview of current architecture](https://github.com/DafnyVSCode/Dafny-VSCode#architecture)
